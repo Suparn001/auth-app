@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: auth-app
+  profiles:
+    active: dev
+  port: 8082
+
+# configurations
+#database configurations
+
+#mysql configurations
+
+#email configurations
+
+#oauth2 configurations

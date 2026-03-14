@@ -1,0 +1,4 @@
+# production version of configurations
+
+server:
+  port: 8089

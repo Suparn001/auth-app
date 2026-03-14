@@ -1,0 +1,24 @@
+package com.gautam.auth_app.services;
+
+import com.gautam.auth_app.dtos.UserDto;
+
+public interface UserService {
+    // create user
+    UserDto createUser(UserDto userDto);
+
+    // get user by email
+    UserDto getUserByEMail(String email);
+
+    // update User
+    UserDto updateUser(UserDto userDto, String userId);
+
+    // delete user
+    void deleteUser(String userId);
+
+    // get user by id
+    UserDto getUserById(String userId);
+
+    // get All users
+    Iterable<UserDto> getAllUsers();
+
+}
